@@ -1,0 +1,174 @@
+.container {
+  max-width: 800px;
+  margin: 40px auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  user-select: none;
+}
+
+.title {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  text-align: center;
+  letter-spacing: 0.05em;
+  color: #0D6EFD;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.dropzone {
+  border: 3px dashed #0D6EFD;
+  border-radius: 15px;
+  padding: 40px;
+  text-align: center;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+  color: #0D6EFD;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 0 20px rgb(13 110 253 / 0.15);
+  background: #F0F8FF;
+  margin-bottom: 30px;
+  font-size: 1.2rem;
+  letter-spacing: 0.02em;
+}
+
+.dropzoneActive {
+  background-color: #cce5ff;
+  border-color: #0056b3;
+  color: #004085;
+  box-shadow: 0 0 25px rgb(0 86 179 / 0.4);
+}
+
+.dropzoneText {
+  margin: 0;
+}
+
+.noFiles {
+  text-align: center;
+  color: #777;
+  font-style: italic;
+  margin-top: 20px;
+}
+
+.fileListWrapper {
+  overflow-x: auto;
+}
+
+.fileTable {
+  width: 100%;
+  border-collapse: collapse;
+  box-shadow: 0 4px 8px rgb(13 110 253 / 0.1);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.fileTable thead {
+  background: linear-gradient(90deg, #0D6EFD, #5a9bff);
+  color: white;
+  font-weight: 700;
+}
+
+.fileTable th, .fileTable td {
+  padding: 14px 18px;
+  text-align: left;
+}
+
+.fileRow:hover {
+  background-color: #e7f1ff;
+  cursor: pointer;
+  font-weight: 600;
+  color: #0D6EFD;
+}
+
+.modalOverlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0,0,0,0.85);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  overflow-y: auto;
+}
+
+.modalContent {
+  background: white;
+  border-radius: 12px;
+  padding: 20px 30px;
+  max-width: 95vw;
+  max-height: 95vh;
+  position: relative;
+  overflow-y: auto;
+}
+
+.closeBtn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 2.5rem;
+  background: transparent;
+  border: none;
+  color: #0D6EFD;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.closeBtn:hover {
+  color: #0056b3;
+}
+
+.previewImage {
+  max-width: 100%;
+  max-height: 80vh;
+  display: block;
+  margin: 0 auto;
+  border-radius: 8px;
+  box-shadow: 0 0 15px rgba(13, 110, 253, 0.4);
+}
+
+.unsupportedMsg {
+  font-style: italic;
+  color: #999;
+  font-size: 1.1rem;
+  text-align: center;
+  padding: 30px;
+}
+
+.pdfControls {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.pdfControls button {
+  margin: 0 10px;
+  padding: 6px 12px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  background: #0D6EFD;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.pdfControls button:hover {
+  background: #0056b3;
+}
+
+
+
+.downloadLink {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 8px 15px;
+  background-color: #0D6EFD;
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.25s ease;
+}
+
+.downloadLink:hover {
+  background-color: #0056b3;
+}
